@@ -1,0 +1,4 @@
+period,days,signal_days,n_target_null_days,h_news_pos_days,h_news_pos_freq,h_news_pos_up_days,h_news_pos_up_share,up_day_share,h_cb_pos_days,h_news_gt_h_base_days,intraday_trade_days,intraday_real_trade_days
+train,489,489,0,127,0.25971370143149286,55,0.4330708661417323,0.4703476482617587,306,112,108,87
+validation,465,465,0,107,0.23010752688172043,58,0.5420560747663551,0.5397849462365591,148,45,45,29
+full,954,954,0,234,0.24528301886792453,113,0.4829059829059829,0.5041928721174004,454,157,153,116
